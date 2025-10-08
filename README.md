@@ -1,0 +1,2 @@
+# lgulalloscholarshipsystem
+LGU LAL-LO SCHOLARSHIP ASSISTANCE TRACKING SYSTEM
